@@ -8,7 +8,7 @@
 
 - Full-Stack Developer at **UniPro International Uniforms** since August 2025.
 - **M.S. Computer Information Systems** and **B.S. Computer Science (Cyber Security)**, Kean University.
-- **Research Assistant at Kean University:** designed and built [qsar-modeling-tool](https://github.com/Brayanketchup/qsar-modeling-tool), a Streamlit app that builds and validates QSAR machine learning models for drug discovery.
+- **Graduate Research Assistant at Kean University:** researched QSAR machine learning models for drug discovery and presented the work as a poster at Research Days.
 
 ## Stack
 
@@ -21,7 +21,6 @@
 ## Featured projects
 
 - **[sftp-worklog](https://github.com/Brayanketchup/sftp-worklog)**: Git version control, upload verification and daily work reports for websites deployed over SFTP (TypeScript, Node.js).
-- **[qsar-modeling-tool](https://github.com/Brayanketchup/qsar-modeling-tool)**: builds and validates QSAR models for drug discovery, with genetic-algorithm feature selection implemented from scratch (Python, Streamlit, scikit-learn).
 - **[ai-ticket-agent](https://github.com/Brayanketchup/ai-ticket-agent)**: turns a support ticket number into a tested root-cause report, with read-only safety rails for AI assistants (Python).
 - **[support-ticket-dashboard](https://github.com/Brayanketchup/support-ticket-dashboard)**: in-browser analytics for helpdesk tickets with filters, trends and charts (React, TypeScript, Recharts).
 - **[ecommerce_demo](https://github.com/Brayanketchup/ecommerce_demo)**: clothing-store storefront with catalog, search and cart ([live demo](https://ecommerce-demo-eight-xi.vercel.app); React, Tailwind).
