@@ -12,7 +12,7 @@
 
 ## Stack
 
-- **Languages:** JavaScript, TypeScript, PHP, Python
+- **Languages:** JavaScript, TypeScript, PHP, Python, Perl, SQL
 - **Frontend:** React, Next.js, Tailwind CSS
 - **Backend:** Node.js, Express
 - **Databases:** MySQL, MongoDB, Firebase
@@ -22,7 +22,7 @@
 
 - **[sftp-worklog](https://github.com/Brayanketchup/sftp-worklog)**: Git version control, upload verification and daily work reports for websites deployed over SFTP (TypeScript, Node.js).
 - **[ai-ticket-agent](https://github.com/Brayanketchup/ai-ticket-agent)**: turns a support ticket number into a tested root-cause report, with read-only safety rails for AI assistants (Python).
-- **[support-ticket-dashboard](https://github.com/Brayanketchup/support-ticket-dashboard)**: in-browser analytics for helpdesk tickets with filters, trends and charts (React, TypeScript, Recharts).
+- **[support-ticket-dashboard](https://github.com/Brayanketchup/support-ticket-dashboard)**: in-browser analytics for helpdesk tickets with filters, trends and charts (React, TypeScript, Recharts; fictional sample data).
 - **[ecommerce_demo](https://github.com/Brayanketchup/ecommerce_demo)**: clothing-store storefront with catalog, search and cart ([live demo](https://ecommerce-demo-eight-xi.vercel.app); React, Tailwind).
 
 ## Team project
